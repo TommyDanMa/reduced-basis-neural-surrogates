@@ -124,17 +124,6 @@ structure-preserving neural operators. See `report/report.md` §11.
 Julia ≥ 1.10 (developed on 1.12). Key packages: Lux, KolmogorovArnold, Zygote,
 Optimisers, CairoMakie/GLMakie, JLD2, QuasiMonteCarlo (see `Project.toml`).
 
-## Contributions and assistance
-
-This was an independent exploration, **not Tommy's Treball de Recerca**.
-Tommy participated in defining the modeling direction, studying POD and the PDE
-methods, and using AI assistance during implementation. His father contributed to
-implementation. The project was collaborative and AI-assisted; repository contents
-and commit authors do not establish that Tommy independently wrote every algorithm,
-test, or experiment. The exact original AI tools and file-by-file division of work
-are not recorded here. External methods and sources are cited in `report/refs.bib`.
-RadiativeSurrogates.jl is the nonlinear continuation of this exploration.
-Codex assisted with the November 2026 factual documentation corrections.
 
 ## Fresh-clone demonstration limits
 
